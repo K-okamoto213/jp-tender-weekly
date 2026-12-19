@@ -59,6 +59,7 @@ if gc:  # GoatCounter の公開カウンター(サイト全体の総数)。設�
 row["errors"] = " | ".join(errors)
 path = ROOT / "data" / "metrics.csv"
 cols = ["date", "http_ok", "latest", "items", "stars", "watchers", "forks", "visits", "errors"]
+path.parent.mkdir(parents=True, exist_ok=True)
 new = not path.exists()
 with path.open("a", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
