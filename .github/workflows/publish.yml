@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", "data/weeks/**", ".github/workflows/publish.yml"]
+    paths: ["scripts/**", "data/weeks/**", ".github/workflows/publish.yml", "google-site-verification.txt"]
 permissions:
   contents: write
   pages: write
@@ -47,6 +47,9 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: notify search engines (IndexNow、アカウント不要・失敗しても公開は成功のまま)
+        continue-on-error: true
+        run: python3 scripts/indexnow.py --send
       - name: weekly release (通知の購読用)
         if: github.event_name != 'push'
         env:
