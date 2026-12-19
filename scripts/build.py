@@ -169,6 +169,7 @@ def main():
         f'<li><a href="{BASE}weeks/{w["week"]}.html">{w["start"]} 〜 {w["end"]}</a>({len(w["items"])} 件)</li>' for w in weeks) + "</ul>"
     (SITE / "archive.html").write_text(page("過去の週 | 入札の週報", arch, "archive.html"), encoding="utf-8")
     lastmod["archive.html"] = lastmod[""]
+    lastmod["about.html"] = lastmod[""]
     about = """<h1>このサイトについて</h1>
 <p>国・独立行政法人・大学・自治体の入札公告から、小さな事業者でも取りやすい IT・Web・翻訳・データ・動画の案件を、毎週月曜に自動でまとめています。無料です。</p>
 <h2>更新を受け取る</h2><p><a href="feed.xml">RSS(Atom)</a> を RSS リーダーに登録するか、GitHub の
