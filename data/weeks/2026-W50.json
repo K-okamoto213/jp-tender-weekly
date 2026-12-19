@@ -1,0 +1,466 @@
+{
+ "week": "2026-W50",
+ "start": "2026-12-07",
+ "end": "2026-12-13",
+ "fetched_at": "2026-12-20T00:13:24+09:00",
+ "source": "官公需情報ポータルサイト検索API https://www.kkj.go.jp/s/",
+ "keywords": [
+  "ホームページ",
+  "ウェブサイト",
+  "システム開発",
+  "システム改修",
+  "アプリ",
+  "翻訳",
+  "多言語",
+  "データ入力",
+  "データ化",
+  "生成AI",
+  "AI",
+  "RPA",
+  "動画制作",
+  "SNS",
+  "デジタル化",
+  "DX"
+ ],
+ "api_hits": {
+  "ホームページ": 0,
+  "ウェブサイト": 3,
+  "システム開発": 3,
+  "システム改修": 0,
+  "アプリ": 8,
+  "翻訳": 2,
+  "多言語": 0,
+  "データ入力": 2,
+  "データ化": 1,
+  "生成AI": 6,
+  "AI": 10,
+  "RPA": 0,
+  "動画制作": 0,
+  "SNS": 1,
+  "デジタル化": 3,
+  "DX": 2
+ },
+ "items": [
+  {
+   "name": "デジタル化された飛行計画の受理及び飛行計画調整の高度化に関する調査",
+   "date": "2026-12-07",
+   "org": "国土交通省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "デジタル化"
+   ]
+  },
+  {
+   "name": "ドローン情報基盤システムにおける生成AIを用いた脆弱性対応作業",
+   "date": "2026-12-07",
+   "org": "国土交通省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "生成AI",
+    "AI"
+   ]
+  },
+  {
+   "name": "デジタル化された飛行計画の受理及び飛行計画調整の高度化に関する調査",
+   "date": "2026-12-07",
+   "org": "国土交通省航空局",
+   "pref": "東京都",
+   "city": "千代田区",
+   "proc": "",
+   "uri": "https://www.mlit.go.jp\"/common/002049271.pdf\"",
+   "price": null,
+   "kws": [
+    "デジタル化"
+   ]
+  },
+  {
+   "name": "ドローン情報基盤システムにおける生成ＡＩを用いた脆弱性対応作業",
+   "date": "2026-12-07",
+   "org": "国土交通省航空局",
+   "pref": "東京都",
+   "city": "千代田区",
+   "proc": "",
+   "uri": "https://www.mlit.go.jp\"/common/002049262.pdf\"",
+   "price": null,
+   "kws": [
+    "生成AI",
+    "AI"
+   ]
+  },
+  {
+   "name": "京都市立日吉ケ丘高等学校 可動式机・椅子の配備について（DXハイスクール）",
+   "date": "2026-12-08",
+   "org": "京都府京都市",
+   "pref": "京都府",
+   "city": "京都市",
+   "proc": "一般競争入札",
+   "uri": "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/463952.htm",
+   "price": 1543200,
+   "kws": [
+    "DX"
+   ]
+  },
+  {
+   "name": "令和9・10年度競争参加資格（建設工事及び測量・建設コンサルタント等業務）定期審査に係る申請内容確認、データ入力及び資格審査結果通知書作成等業務一式",
+   "date": "2026-12-08",
+   "org": "厚生労働省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "データ入力"
+   ]
+  },
+  {
+   "name": "令和９年度システム開発評価・危機管理センターで使用する電気の購入",
+   "date": "2026-12-08",
+   "org": "国土交通省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "システム開発"
+   ]
+  },
+  {
+   "name": "先端AI開発装置他の購入",
+   "date": "2026-12-08",
+   "org": "国土交通省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "令和９年度システム開発評価・危機管理センターで使用する電気の購入",
+   "date": "2026-12-08",
+   "org": "国土交通省航空局",
+   "pref": "東京都",
+   "city": "千代田区",
+   "proc": "",
+   "uri": "https://www.mlit.go.jp\"/common/002049501.pdf\"",
+   "price": null,
+   "kws": [
+    "システム開発"
+   ]
+  },
+  {
+   "name": "免疫受容体配列を対象としたAIモデル実装・評価支援業務 一式",
+   "date": "2026-12-08",
+   "org": "国立大学法人東京工業大学",
+   "pref": "東京都",
+   "city": "目黒区",
+   "proc": "",
+   "uri": "http://www.zaimu.titech.ac.jp/keiyaku/kanren/koukoku/wpsys/wp-content/uploads/%E5%85%8D%E7%96%AB%E5%8F%97%E5%AE%B9%E4%BD%93%E9%85%8D%E5%88%97%E3%82%92%E5%AF%BE%E8%B1%A1%E3%81%A8%E3%81%97%E3%81%9FAI%E3%83%A2%E3%83%87%E3%83%AB%E5%AE%9F%E8%A3%85%E3%83%BB%E8%A9%95%E4%BE%A1%E6%94%AF%E6%8F%B4%E6%A5%AD%E5%8B%99-%E4%B8%80%E5%BC%8F_R8.12.8_R9.1.12.pdf",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "事務業務用生成AIシステム構築",
+   "date": "2026-12-08",
+   "org": "国立研究開発法人国立成育医療研究センター",
+   "pref": "東京都",
+   "city": "世田谷区",
+   "proc": "",
+   "uri": "https://www.ncchd.go.jp/purchase/20261208_02.pdf",
+   "price": null,
+   "kws": [
+    "生成AI",
+    "AI"
+   ]
+  },
+  {
+   "name": "生成AIを活用した診療支援サービス",
+   "date": "2026-12-08",
+   "org": "独立行政法人国立病院機構高崎総合医療センター",
+   "pref": "群馬県",
+   "city": "高崎市",
+   "proc": "",
+   "uri": "https://takasaki.hosp.go.jp/pdf/nyusatsu_20261208-1.pdf",
+   "price": null,
+   "kws": [
+    "生成AI",
+    "AI"
+   ]
+  },
+  {
+   "name": "令和10年度保全システムの設計開発アプリケーション保守等業務 （令和8年12月8日）",
+   "date": "2026-12-08",
+   "org": "独立行政法人都市再生機構本社",
+   "pref": "神奈川県",
+   "city": "横浜市",
+   "proc": "",
+   "uri": "https://www.ur-net.go.jp/orders/honsha/pdf/order_44622_1.pdf",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "令和10年度共益費水道管理システムの設計開発アプリケーション保守等業務 （令和8年12月8日）",
+   "date": "2026-12-08",
+   "org": "独立行政法人都市再生機構本社",
+   "pref": "神奈川県",
+   "city": "横浜市",
+   "proc": "",
+   "uri": "https://www.ur-net.go.jp/orders/honsha/pdf/order_44617_1.pdf",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "令和10年度共通管理システムの設計開発アプリケーション保守等業務 （令和8年12月8日）",
+   "date": "2026-12-08",
+   "org": "独立行政法人都市再生機構本社",
+   "pref": "神奈川県",
+   "city": "横浜市",
+   "proc": "",
+   "uri": "https://www.ur-net.go.jp/orders/honsha/pdf/order_44618_1.pdf",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "令和10年度分譲宅地管理システムの設計開発アプリケーション保守等業務 （令和8年12月8日）",
+   "date": "2026-12-08",
+   "org": "独立行政法人都市再生機構本社",
+   "pref": "神奈川県",
+   "city": "横浜市",
+   "proc": "",
+   "uri": "https://www.ur-net.go.jp/orders/honsha/pdf/order_44621_1.pdf",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "令和10年度募集賃貸管理システムの設計開発アプリケーション保守等業務 （令和8年12月8日）",
+   "date": "2026-12-08",
+   "org": "独立行政法人都市再生機構本社",
+   "pref": "神奈川県",
+   "city": "横浜市",
+   "proc": "",
+   "uri": "https://www.ur-net.go.jp/orders/honsha/pdf/order_44623_1.pdf",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "令和10年度団地再生システムの設計開発アプリケーション保守等業務 （令和8年12月8日）",
+   "date": "2026-12-08",
+   "org": "独立行政法人都市再生機構本社",
+   "pref": "神奈川県",
+   "city": "横浜市",
+   "proc": "",
+   "uri": "https://www.ur-net.go.jp/orders/honsha/pdf/order_44620_1.pdf",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "令和10年度家賃収納管理システムの設計開発アプリケーション保守等業務 （令和8年12月8日）",
+   "date": "2026-12-08",
+   "org": "独立行政法人都市再生機構本社",
+   "pref": "神奈川県",
+   "city": "横浜市",
+   "proc": "",
+   "uri": "https://www.ur-net.go.jp/orders/honsha/pdf/order_44616_1.pdf",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "令和８年度生成AIを活用した予算執行業務の効率化・高度化支援業務[総合評価落札方式]",
+   "date": "2026-12-08",
+   "org": "環境省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "生成AI",
+    "AI"
+   ]
+  },
+  {
+   "name": "令和 9 年度 日本科学未来館公式ウェブシステム・ウェブサイト の更新、運用支援及び保守業務 一式",
+   "date": "2026-12-08",
+   "org": "科学技術振興機構様",
+   "pref": "",
+   "city": "",
+   "proc": "",
+   "uri": "https://choutatsu.jst.go.jp/kankouju/22_2026_26.html",
+   "price": null,
+   "kws": [
+    "ウェブサイト"
+   ]
+  },
+  {
+   "name": "令和９年度内閣府青年国際交流事業の募集等に係るSNS等による広報業務",
+   "date": "2026-12-09",
+   "org": "内閣府",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "SNS"
+   ]
+  },
+  {
+   "name": "【本省】令和８年度ＡＩを活用した情報システムの脆弱性分析調査業務",
+   "date": "2026-12-09",
+   "org": "経済産業省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "令和９・１０年度競争参加資格(建設工事及び測量・建設コンサルタント等業務)定期審査に係る申請内容確認、データ入力及び資格審査結果通知書作成等業務一式",
+   "date": "2026-12-09",
+   "org": "経済産業省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "データ入力"
+   ]
+  },
+  {
+   "name": "【九州地方整備局】令和８年度 ＤＸ推進人材育成及び業務改善伴走支援業務",
+   "date": "2026-12-10",
+   "org": "国土交通省",
+   "pref": "福岡県",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "DX"
+   ]
+  },
+  {
+   "name": "クラウドアプリソフトウェアの更新",
+   "date": "2026-12-10",
+   "org": "国立研究開発法人海上・港湾・航空技術研究所海上技術安全研究所",
+   "pref": "東京都",
+   "city": "三鷹市",
+   "proc": "",
+   "uri": "https://www.nmri.go.jp/bid/pdf/koukokuR8.12.10_1.pdf",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "（RE-00955）IFMIF/EVEDA事業チームに関する秘書・通訳・翻訳等業務1名の派遣【掲載期間：2026年12月10日～2027年1月12日】",
+   "date": "2026-12-10",
+   "org": "国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門六ヶ所核融合研究所",
+   "pref": "青森県",
+   "city": "六ヶ所村",
+   "proc": "一般競争入札",
+   "uri": "https://www.qst.go.jp/uploaded/attachment/54309.pdf",
+   "price": null,
+   "kws": [
+    "翻訳"
+   ]
+  },
+  {
+   "name": "独立行政法人国民生活センター所蔵資料メタデータ化業務 一式[PDF形式](92KB)",
+   "date": "2026-12-10",
+   "org": "独立行政法人国民生活センター",
+   "pref": "神奈川県",
+   "city": "相模原市",
+   "proc": "一般競争入札",
+   "uri": "https://www.kokusen.go.jppdf/su-20261210.pdf",
+   "price": null,
+   "kws": [
+    "データ化"
+   ]
+  },
+  {
+   "name": "国立大学法人福井大学医学部附属病院ウェブサイトリニューアル事業の公募について",
+   "date": "2026-12-11",
+   "org": "国立大学法人福井大学",
+   "pref": "福井県",
+   "city": "福井市",
+   "proc": "",
+   "uri": "https://www.u-fukui.ac.jp/wp/wp-content/uploads/20261201_koukoku_2.pdf",
+   "price": null,
+   "kws": [
+    "ウェブサイト"
+   ]
+  },
+  {
+   "name": "消費者庁ウェブサイト統合に向けた関連サイトの設計及びデザイン等業務",
+   "date": "2026-12-11",
+   "org": "消費者庁",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "ウェブサイト"
+   ]
+  },
+  {
+   "name": "令和9年度「客観日本」日本語原稿の中国語翻訳・ネイティブチェック業務 一式",
+   "date": "2026-12-11",
+   "org": "科学技術振興機構様",
+   "pref": "",
+   "city": "",
+   "proc": "",
+   "uri": "https://choutatsu.jst.go.jp/kankouju/47_2026_40.html",
+   "price": null,
+   "kws": [
+    "翻訳"
+   ]
+  },
+  {
+   "name": "AI を活用した国会関連システムの脆弱性診断作業 １式",
+   "date": "2026-12-11",
+   "org": "衆議院",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  }
+ ]
+}

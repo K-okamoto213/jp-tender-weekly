@@ -1,0 +1,402 @@
+{
+ "week": "2026-W49",
+ "start": "2026-11-30",
+ "end": "2026-12-06",
+ "fetched_at": "2026-12-20T00:13:58+09:00",
+ "source": "官公需情報ポータルサイト検索API https://www.kkj.go.jp/s/",
+ "keywords": [
+  "ホームページ",
+  "ウェブサイト",
+  "システム開発",
+  "システム改修",
+  "アプリ",
+  "翻訳",
+  "多言語",
+  "データ入力",
+  "データ化",
+  "生成AI",
+  "AI",
+  "RPA",
+  "動画制作",
+  "SNS",
+  "デジタル化",
+  "DX"
+ ],
+ "api_hits": {
+  "ホームページ": 0,
+  "ウェブサイト": 2,
+  "システム開発": 0,
+  "システム改修": 0,
+  "アプリ": 5,
+  "翻訳": 3,
+  "多言語": 0,
+  "データ入力": 0,
+  "データ化": 1,
+  "生成AI": 5,
+  "AI": 13,
+  "RPA": 0,
+  "動画制作": 2,
+  "SNS": 0,
+  "デジタル化": 2,
+  "DX": 0
+ },
+ "items": [
+  {
+   "name": "予防接種と子どもの健康等（英語・中国語・ベトナム語）の作成について（翻訳含む）",
+   "date": "2026-11-30",
+   "org": "京都府京都市",
+   "pref": "京都府",
+   "city": "京都市",
+   "proc": "一般競争入札",
+   "uri": "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/buppin/./2026/461871.htm",
+   "price": 3231000,
+   "kws": [
+    "翻訳"
+   ]
+  },
+  {
+   "name": "AI 電話サービス提供業務 一式",
+   "date": "2026-11-30",
+   "org": "国立大学法人東海国立大学機構岐阜大学",
+   "pref": "岐阜県",
+   "city": "岐阜市",
+   "proc": "",
+   "uri": "https://www.gifu-u.ac.jp/about/financial_affairs/procurement/eca3149df8e92b1f98a7ccfc22f2803e.pdf",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "商用AIを活用した情報システムの脆弱性点検業務 一式",
+   "date": "2026-11-30",
+   "org": "文部科学省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "AIを活用した脆弱性点検に係る調査・分析業務",
+   "date": "2026-12-01",
+   "org": "内閣府",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "統合スポット管理システム他１件における生成AIを用いた脆弱性調査",
+   "date": "2026-12-01",
+   "org": "国土交通省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "生成AI",
+    "AI"
+   ]
+  },
+  {
+   "name": "航空交通管制情報処理システムにおける生成AIを用いた脆弱性診断業務",
+   "date": "2026-12-01",
+   "org": "国土交通省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "生成AI",
+    "AI"
+   ]
+  },
+  {
+   "name": "統合スポット管理システム他１件における生成ＡＩを用いた脆弱性調査",
+   "date": "2026-12-01",
+   "org": "国土交通省航空局",
+   "pref": "東京都",
+   "city": "千代田区",
+   "proc": "",
+   "uri": "https://www.mlit.go.jp/common/002048634.pdf",
+   "price": null,
+   "kws": [
+    "生成AI",
+    "AI"
+   ]
+  },
+  {
+   "name": "航空交通管制情報処理システムにおける生成ＡＩを用いた脆弱性診断業務",
+   "date": "2026-12-01",
+   "org": "国土交通省航空局",
+   "pref": "東京都",
+   "city": "千代田区",
+   "proc": "",
+   "uri": "https://www.mlit.go.jp/common/002048635.pdf",
+   "price": null,
+   "kws": [
+    "生成AI",
+    "AI"
+   ]
+  },
+  {
+   "name": "NEDO事業分野紹介動画制作業務",
+   "date": "2026-12-01",
+   "org": "国立研究開発法人新エネルギー・産業技術総合開発機構",
+   "pref": "神奈川県",
+   "city": "川崎市",
+   "proc": "一般競争入札",
+   "uri": "https://www.nedo.go.jp/content/800076537.pdf",
+   "price": null,
+   "kws": [
+    "動画制作"
+   ]
+  },
+  {
+   "name": "令和9年度スカラシップ・アドバイザー派遣事業に係る派遣支援業務、更新プログラムの運営業務及び動画制作・動画コンテンツ配信サービスの運用業務",
+   "date": "2026-12-01",
+   "org": "独立行政法人日本学生支援機構",
+   "pref": "東京都",
+   "city": "新宿区",
+   "proc": "",
+   "uri": "https://www.jasso.go.jp/about/procurement/nyusatsu_buppin/__icsFiles/afieldfile/2026/11/30/20261221_scholarship_adviser.pdf",
+   "price": null,
+   "kws": [
+    "動画制作"
+   ]
+  },
+  {
+   "name": "令和9年度J-STAGE投稿審査システム（ベーシックタイプ）アプリケーション保守・システム運用業務 一式",
+   "date": "2026-12-01",
+   "org": "科学技術振興機構様",
+   "pref": "",
+   "city": "",
+   "proc": "",
+   "uri": "https://choutatsu.jst.go.jp/kankouju/46_2026_176.html",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "生成AIを活用した情報システムソースコード脆弱性診断業務",
+   "date": "2026-12-02",
+   "org": "会計検査院",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "生成AI",
+    "AI"
+   ]
+  },
+  {
+   "name": "MRI装置AI画像再構成ソフト １式",
+   "date": "2026-12-02",
+   "org": "国立研究開発法人国立長寿医療研究センター",
+   "pref": "愛知県",
+   "city": "大府市",
+   "proc": "",
+   "uri": "https://www.ncgg.go.jp/ncgg-chotatsu/documents/2026120202.pdf",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "2027年度 総説解説フラグ付加システムのアプリケーション保守 一式",
+   "date": "2026-12-02",
+   "org": "科学技術振興機構様",
+   "pref": "",
+   "city": "",
+   "proc": "",
+   "uri": "https://choutatsu.jst.go.jp/kankouju/46_2026_183.html",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "AI技術による自動音声応答技術（ボイスボット）を利用した電話受付業務に係る調査研究",
+   "date": "2026-12-02",
+   "org": "総務省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "ＡＩ翻訳システム用電子計算機賃貸借",
+   "date": "2026-12-03",
+   "org": "国家公安委員会（警察庁）兵庫県警察",
+   "pref": "兵庫県",
+   "city": "神戸市",
+   "proc": "",
+   "uri": "https://www.police.pref.hyogo.lg.jp/chotatu/kou_data/2026/B26120301.pdf",
+   "price": null,
+   "kws": [
+    "翻訳",
+    "AI"
+   ]
+  },
+  {
+   "name": "令和８年度 課税資料（給与支払報告書）データ化業務",
+   "date": "2026-12-03",
+   "org": "宮城県岩沼市",
+   "pref": "宮城県",
+   "city": "岩沼市",
+   "proc": "",
+   "uri": "https://www.city.iwanuma.miyagi.jp/business/keiyaku/documents/R81203_koukoku_206.pdf",
+   "price": null,
+   "kws": [
+    "データ化"
+   ]
+  },
+  {
+   "name": "08-0049-0284 広島AIプロセス「報告枠組み2.0」の参加促進等に関する調査研究の請負",
+   "date": "2026-12-03",
+   "org": "総務省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "国立大学法人福井大学医学部附属病院ウェブサイトリニューアル事業の公募について",
+   "date": "2026-12-04",
+   "org": "国立大学法人福井大学",
+   "pref": "福井県",
+   "city": "福井市",
+   "proc": "",
+   "uri": "https://www.u-fukui.ac.jp/wp/wp-content/uploads/20261201_koukoku.pdf",
+   "price": null,
+   "kws": [
+    "ウェブサイト"
+   ]
+  },
+  {
+   "name": "AI造船技術実証施設計測環境の構築",
+   "date": "2026-12-04",
+   "org": "国立研究開発法人海上・港湾・航空技術研究所海上技術安全研究所",
+   "pref": "東京都",
+   "city": "三鷹市",
+   "proc": "",
+   "uri": "https://www.nmri.go.jp/bid/pdf/koukokuR8.12.4_1.pdf",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "令和9～10年度 国際関連事業に係る翻訳（日英独仏中韓の翻訳、英文校閲）の一括委託（PDF:382KB）",
+   "date": "2026-12-04",
+   "org": "独立行政法人労働政策研究・研修機構",
+   "pref": "東京都",
+   "city": "練馬区",
+   "proc": "",
+   "uri": "https://www.jil.go.jp/information/nyusatsu/document/20261204a.pdf",
+   "price": null,
+   "kws": [
+    "翻訳"
+   ]
+  },
+  {
+   "name": "一般競争入札「ポジフィルムデジタル化業務」（PDF）",
+   "date": "2026-12-04",
+   "org": "独立行政法人国立文化財機構京都国立博物館",
+   "pref": "京都府",
+   "city": "京都市",
+   "proc": "",
+   "uri": "https://www.kyohaku.go.jp/jp/assets/bid/bid_20261204.pdf",
+   "price": null,
+   "kws": [
+    "デジタル化"
+   ]
+  },
+  {
+   "name": "交通安全環境研究所ウェブサイトリニューアルに係るデザイン・CMSテンプレート制作業務",
+   "date": "2026-12-04",
+   "org": "独立行政法人自動車技術総合機構交通安全環境研究所",
+   "pref": "東京都",
+   "city": "調布市",
+   "proc": "",
+   "uri": "https://www.ntsel.go.jp/alias/pc/chotatsu/cyoutatsu_file/2026/261204_2.pdf",
+   "price": null,
+   "kws": [
+    "ウェブサイト"
+   ]
+  },
+  {
+   "name": "令和８年度上高地公園線道路規制・避難対策情報共有アプリ構築業務",
+   "date": "2026-12-04",
+   "org": "環境省",
+   "pref": "長野県",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "令和８年度上高地公園線道路規制・避難対策情報共有アプリ構築業務",
+   "date": "2026-12-04",
+   "org": "環境省信越自然環境事務所",
+   "pref": "長野県",
+   "city": "長野市",
+   "proc": "",
+   "uri": "https://chubu.env.go.jp/shinetsu/content/000445718.pdf",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "新聞原紙のデジタル化 約62万８千コマ（予定）",
+   "date": "2026-12-04",
+   "org": "衆議院",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "デジタル化"
+   ]
+  },
+  {
+   "name": "救助費用の求償効率化に向けたアプリケーションの機能改修等業務",
+   "date": "2026-12-04",
+   "org": "防災庁東京都",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+name: publish
+# 毎週月曜 09:40(JST)に前の週の公告を取り、サイトを作り直して公開する。失敗したら issue を立てる(GitHub が所有者に通知)。
+on:
+  schedule:
+    - cron: "40 0 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "data/weeks/**", ".github/workflows/publish.yml"]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: fetch (schedule / manual only)
+        if: github.event_name != 'push'
+        run: python3 scripts/fetch.py
+      - name: commit data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/weeks
+          git diff --cached --quiet || git commit -m "data: $(ls data/weeks | sort | tail -1 | sed 's/.json//')"
+          git push
+      - name: build
+        env:
+          GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE }}
+        run: python3 scripts/build.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: weekly release (通知の購読用)
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          W=$(ls data/weeks | sort | tail -1 | sed 's/.json//')
+          if ! gh release view "week-$W" >/dev/null 2>&1; then
+            python3 scripts/release_notes.py "$W" > notes.md
+            gh release create "week-$W" --title "入札の週報 $W" --notes-file notes.md
+          fi
+      - name: notify on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create selfcheck --color B60205 2>/dev/null || true
+          if [ "$(gh issue list --label selfcheck --state open --json number -q length)" = "0" ]; then
+            gh issue create --title "publish failed $(date -u +%F)" --label selfcheck \
+              --body "run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          fi
