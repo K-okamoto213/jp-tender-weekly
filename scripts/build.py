@@ -6,7 +6,10 @@ topics.html、feed.xml(Atom)、status.json(自己点検用)、sitemap.xml(lastmo
 アクセス解析: 環境変数 GOATCOUNTER_CODE があるときだけ GoatCounter(Cookie なし・個人を特定しない)のタグを入れる。
 検索の入口のページは、件数が MIN_ITEMS 未満なら作らない(薄いページを増やさない)。
 """
-import datetime, hashlib, html, json, os, pathlib, collections
+import datetime, hashlib, html, json, os, pathlib, collections, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import awards  # 落札結果のページ(調達ポータルの落札実績オープンデータ)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -53,7 +56,7 @@ def page(title, body, path, desc=DESC, ld=None):
 <meta name="twitter:card" content="summary">{f'<meta name="google-site-verification" content="{e(GSV)}">' if GSV else ""}
 <link rel="canonical" href="{BASE}{path}"><link rel="alternate" type="application/atom+xml" href="{BASE}feed.xml" title="入札の週報">
 <style>{CSS}</style>{ldj}{analytics()}</head><body>
-<nav><a href="{BASE}">最新の週</a><a href="{BASE}archive.html">過去の週</a><a href="{BASE}topics.html">分野別・地域別</a><a href="{BASE}feed.xml">RSS(Atom)</a><a href="{BASE}about.html">このサイトについて</a></nav>
+<nav><a href="{BASE}">最新の週</a><a href="{BASE}archive.html">過去の週</a><a href="{BASE}topics.html">分野別・地域別</a><a href="{BASE}award/index.html">落札結果</a><a href="{BASE}feed.xml">RSS(Atom)</a><a href="{BASE}about.html">このサイトについて</a></nav>
 {body}
 <footer>出典: <a href="https://www.kkj.go.jp/s/">官公需情報ポータルサイト</a>(中小企業庁)の検索API を用いて作成しています。
 ポータルは発注機関の公告のすべての掲載を保証しておらず、このサイトも同様です。入札の参加の前に、必ず各発注機関の原文を確認してください。
@@ -169,6 +172,8 @@ def main():
                                    desc=f"{pref}の小さな IT・Web・翻訳・データ・動画の入札公告 {len(rows)} 件。毎週月曜に自動で更新する無料の週報。"), encoding="utf-8")
         topics["pref"].append((pref, p, len(rows)))
         lastmod[p] = max(i["date"] for i in rows)
+    AD = ROOT / "data" / "awards"
+    amin = awards.ministry_pages(AD) if AD.exists() and awards.load_meta(AD) else {}  # 府省名 → 落札結果のページ
     by_org = collections.defaultdict(list)
     for i in allitems:
         if org_key(i["org"]):
@@ -180,16 +185,25 @@ def main():
         p = f"org/{org_slug(org)}.html"
         body, rows = listing(org, rows, f"{org}が出した、小さな IT・Web・翻訳・データ・動画の入札公告。")
         body += f'<p class=m><a href="{BASE}org/index.html">発注機関別の一覧へ</a> ・ <a href="{BASE}topics.html">分野別・地域別</a></p>'
+        for mn, mp in amin.items():  # 府省名で始まる機関 → その府省の落札結果へ
+            if org.startswith(mn):
+                body += f'<p class=m><a href="{BASE}{mp}">{e(mn)}の落札結果(IT・Web・翻訳などの分野)を見る</a></p>'
+                break
         ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{org}の入札公告", "url": BASE + p,
               "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "入札の週報", "url": BASE}}
         (SITE / p).write_text(page(f"{org}の入札公告の一覧({len(rows)} 件・毎週更新)| 入札の週報", body, p, ld=ld,
                                    desc=f"{org}の小さな IT・Web・翻訳・データ・動画の入札公告 {len(rows)} 件。毎週月曜に自動で更新する無料の週報。"), encoding="utf-8")
         orgs.append((org, p, len(rows)))
         lastmod[p] = max(i["date"] for i in rows)
+    award_pages, award_stats = {}, {"rows": 0, "kw": 0, "min": 0}
+    if amin or (AD.exists() and awards.load_meta(AD)):
+        award_pages, award_stats = awards.build_awards(AD, SITE, BASE, page, e, orgs, awards.load_meta(AD)["fetched_at"], LANDING_KW)
+        lastmod.update(award_pages)
+    aw_note = (f'<p class=m><a href="{BASE}award/index.html">国の機関の落札結果(分野別・府省別)</a>もあります。</p>' if award_pages else "")
     ob = ["<h1>発注機関別の入札公告</h1>",
           f"<p class=note>{MIN_ORG_ITEMS} 件以上たまった発注機関だけ一覧のページを作っています(機関名は公告の表記のまま)。毎週月曜に自動で更新されます。</p><ul>"]
     ob += [f'<li><a href="{BASE}{p}">{e(k)}</a>({n} 件)</li>' for k, p, n in orgs]
-    ob.append(f'</ul><p class=m><a href="{BASE}topics.html">分野別・地域別</a></p>')
+    ob.append(f'</ul><p class=m><a href="{BASE}topics.html">分野別・地域別</a></p>{aw_note}')
     (SITE / "org" / "index.html").write_text(page("発注機関別の入札公告の一覧 | 入札の週報", "\n".join(ob), "org/index.html"), encoding="utf-8")
     lastmod["org/index.html"] = lastmod[""]
     tb = ["<h1>分野別・地域別の入札公告</h1>",
@@ -197,7 +211,7 @@ def main():
     tb += [f'<li><a href="{BASE}{p}">{e(k)}</a>({n} 件)</li>' for k, p, n in sorted(topics["kw"], key=lambda t: -t[2])]
     tb.append("</ul><h2>地域別</h2><ul>")
     tb += [f'<li><a href="{BASE}{p}">{e(k)}</a>({n} 件)</li>' for k, p, n in sorted(topics["pref"], key=lambda t: t[1])]
-    tb.append(f'</ul><p><a href="{BASE}org/index.html">発注機関別の一覧もあります</a>({len(orgs)} 機関)。</p>')
+    tb.append(f'</ul><p><a href="{BASE}org/index.html">発注機関別の一覧もあります</a>({len(orgs)} 機関)。</p>' + aw_note)
     (SITE / "topics.html").write_text(page("分野別・地域別の入札公告 | 入札の週報", "\n".join(tb), "topics.html"), encoding="utf-8")
     lastmod["topics.html"] = lastmod[""]
     arch = "<h1>過去の週</h1><ul>" + "".join(
@@ -221,14 +235,14 @@ def main():
 <feed xmlns="http://www.w3.org/2005/Atom"><title>入札の週報(小さな IT・Web・翻訳の官公需)</title>
 <id>{BASE}</id><link href="{BASE}"/><link rel="self" href="{BASE}feed.xml"/><updated>{latest['fetched_at']}</updated>
 <author><name>jp-tender-weekly</name></author>{entries}</feed>""", encoding="utf-8")
-    urls = ["", "topics.html", "archive.html", "about.html", "org/index.html"] + [t[1] for t in topics["kw"] + topics["pref"] + orgs] + [f"weeks/{w['week']}.html" for w in weeks]
+    urls = ["", "topics.html", "archive.html", "about.html", "org/index.html"] + [t[1] for t in topics["kw"] + topics["pref"] + orgs] + list(award_pages) + [f"weeks/{w['week']}.html" for w in weeks]
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
         "".join(f"<url><loc>{BASE}{p}</loc>" + (f"<lastmod>{lastmod[p]}</lastmod>" if p in lastmod else "") + "</url>" for p in urls) + "</urlset>", encoding="utf-8")
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n", encoding="utf-8")
     (SITE / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
     status = {"built_at": now, "latest_week": latest["week"], "latest_end": latest["end"],
               "latest_items": len(latest["items"]), "weeks": len(weeks), "analytics": bool(GC),
-              "pages": len(urls), "landing_pages": len(topics["kw"]) + len(topics["pref"]) + len(orgs), "indexnow_key": INDEXNOW_KEY}
+              "pages": len(urls), "landing_pages": len(topics["kw"]) + len(topics["pref"]) + len(orgs) + len(award_pages), "award_pages": len(award_pages), "award_rows": award_stats["rows"], "indexnow_key": INDEXNOW_KEY}
     (SITE / "status.json").write_text(json.dumps(status, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(status, ensure_ascii=False))
 
