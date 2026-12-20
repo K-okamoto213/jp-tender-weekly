@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", "data/weeks/**", ".github/workflows/publish.yml", "google-site-verification.txt"]
+    paths: ["scripts/**", "data/weeks/**", "data/awards/**", "tests/**", ".github/workflows/publish.yml", "google-site-verification.txt"]
 permissions:
   contents: write
   pages: write
@@ -29,12 +29,18 @@ jobs:
       - name: fetch (schedule / manual only)
         if: github.event_name != 'push'
         run: python3 scripts/fetch.py
+      - name: fetch awards (調達ポータルの落札実績オープンデータ、1 ファイル・1 回。失敗しても前回のデータで続ける)
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python3 scripts/fetch_awards.py
+      - name: unit tests
+        run: python3 -m unittest discover -s tests
       - name: commit data
         if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/weeks
+          git add data/weeks data/awards
           git diff --cached --quiet || git commit -m "data: $(ls data/weeks | sort | tail -1 | sed 's/.json//')"
           git push
       - name: build
