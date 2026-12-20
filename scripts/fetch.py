@@ -3,7 +3,7 @@
 
 使い方: python3 scripts/fetch.py [--end YYYY-MM-DD]
 - 規約(https://www.kkj.go.jp/s/?tc=1 の 3): API 利用の旨とポータルへのリンクを明記する。継続的な大量アクセスをしない
-  → 週 1 回、語ごとに 1 リクエスト、間隔 2 秒。
+  → 週 1 回、語ごとに 1 リクエスト、間隔 2 秒。語数の上限は 32(=呼び出し 32 回/週、2026-12 時点は 21)。増やすときは上限内で。
 - 依存なし(標準ライブラリのみ)。
 """
 import argparse, datetime, json, pathlib, re, sys, time, urllib.parse, urllib.request
@@ -12,7 +12,8 @@ import xml.etree.ElementTree as ET
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 KEYWORDS = ["ホームページ", "ウェブサイト", "システム開発", "システム改修", "アプリ",
             "翻訳", "多言語", "データ入力", "データ化", "生成AI", "AI", "RPA",
-            "動画制作", "SNS", "デジタル化", "DX"]
+            "動画制作", "SNS", "デジタル化", "DX",
+            "情報システム", "ソフトウェア", "クラウド", "運用保守", "ネットワーク"]
 API = "http://www.kkj.go.jp/api/"
 JST = datetime.timezone(datetime.timedelta(hours=9))
 price_re = re.compile(r"予定価格[^0-9]{0,20}([0-9,]{4,})\s*円")
