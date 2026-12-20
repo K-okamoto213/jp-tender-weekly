@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """data/weeks/*.json から静的サイト(site/)を作る。依存なし。
 
-出力: index.html(最新の週)、weeks/<週>.html、kw/<分野>.html・pref/<地域>.html(週をまたいだ一覧、検索の入口)、
+出力: index.html(最新の週)、weeks/<週>.html、kw/<分野>.html・pref/<地域>.html・org/<機関>.html+org/index.html(発注機関別、2 件以上の機関だけ。週をまたいだ一覧、検索の入口)、
 topics.html、feed.xml(Atom)、status.json(自己点検用)、sitemap.xml(lastmod 付き)、robots.txt、about.html、IndexNow の鍵のファイル。
 アクセス解析: 環境変数 GOATCOUNTER_CODE があるときだけ GoatCounter(Cookie なし・個人を特定しない)のタグを入れる。
 検索の入口のページは、件数が MIN_ITEMS 未満なら作らない(薄いページを増やさない)。
 """
-import datetime, html, json, os, pathlib, collections
+import datetime, hashlib, html, json, os, pathlib, collections
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -14,6 +14,7 @@ BASE = os.environ.get("SITE_URL", "https://k-okamoto213.github.io/jp-tender-week
 GC = os.environ.get("GOATCOUNTER_CODE", "").strip()
 JST = datetime.timezone(datetime.timedelta(hours=9))
 MIN_ITEMS = 3
+MIN_ORG_ITEMS = 2  # 発注機関別の個別ページは、2 件以上たまった機関だけ(1 件の機関は一覧にも出さない)
 INDEXNOW_KEY = "afc48e3d1227b9c40541f48214f35f8f"  # 公開が前提の鍵(秘密ではない。IndexNow の仕様で site/ に置く)
 _V = ROOT / "google-site-verification.txt"  # Search Console の「HTML タグ」の content の値(公開される値で秘密ではない)。無ければ何も入れない
 GSV = _V.read_text(encoding="utf-8").strip() if _V.exists() else ""
@@ -68,6 +69,16 @@ def item_li(i):
     return f"<li>{link}<br><span class=m>{e(i['date'])} ・ {e(i['org'])}({e(place(i))}) ・ {e(i['proc'] or '方式の記載なし')}{e(price)}</span></li>"
 
 
+def org_key(name):
+    """機関名の表記ゆれ(末尾の「様」・空白)だけ揃える。別の機関は統合しない。"""
+    return (name or "").strip().removesuffix("様").strip()
+
+
+def org_slug(key):
+    """日本語の機関名から URL 用の固定の短い名前(同じ名前なら毎週同じ)。"""
+    return hashlib.sha1(key.encode("utf-8")).hexdigest()[:10]
+
+
 def week_title(w):
     c = collections.Counter(i["kws"][0] for i in w["items"])
     kws = [k for k, _ in c.most_common(3)]
@@ -117,7 +128,7 @@ def main():
                    key=lambda w: w["start"], reverse=True)
     if not weeks:
         raise SystemExit("data/weeks が空")
-    for d in ("weeks", "kw", "pref"):
+    for d in ("weeks", "kw", "pref", "org"):
         (SITE / d).mkdir(parents=True, exist_ok=True)
     # 週をまたいだ一覧(検索の入口)。件数が少ないものは作らない
     allitems = [dict(i, _week=w["week"]) for w in weeks for i in w["items"]]
@@ -157,12 +168,35 @@ def main():
                                    desc=f"{pref}の小さな IT・Web・翻訳・データ・動画の入札公告 {len(rows)} 件。毎週月曜に自動で更新する無料の週報。"), encoding="utf-8")
         topics["pref"].append((pref, p, len(rows)))
         lastmod[p] = max(i["date"] for i in rows)
+    by_org = collections.defaultdict(list)
+    for i in allitems:
+        if org_key(i["org"]):
+            by_org[org_key(i["org"])].append(i)
+    orgs = []
+    for org, rows in sorted(by_org.items(), key=lambda t: (-len(t[1]), t[0])):
+        if len(rows) < MIN_ORG_ITEMS:
+            continue
+        p = f"org/{org_slug(org)}.html"
+        body, rows = listing(org, rows, f"{org}が出した、小さな IT・Web・翻訳・データ・動画の入札公告。")
+        body += f'<p class=m><a href="{BASE}org/index.html">発注機関別の一覧へ</a> ・ <a href="{BASE}topics.html">分野別・地域別</a></p>'
+        ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{org}の入札公告", "url": BASE + p,
+              "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "入札の週報", "url": BASE}}
+        (SITE / p).write_text(page(f"{org}の入札公告の一覧({len(rows)} 件・毎週更新)| 入札の週報", body, p, ld=ld,
+                                   desc=f"{org}の小さな IT・Web・翻訳・データ・動画の入札公告 {len(rows)} 件。毎週月曜に自動で更新する無料の週報。"), encoding="utf-8")
+        orgs.append((org, p, len(rows)))
+        lastmod[p] = max(i["date"] for i in rows)
+    ob = ["<h1>発注機関別の入札公告</h1>",
+          f"<p class=note>{MIN_ORG_ITEMS} 件以上たまった発注機関だけ一覧のページを作っています(機関名は公告の表記のまま)。毎週月曜に自動で更新されます。</p><ul>"]
+    ob += [f'<li><a href="{BASE}{p}">{e(k)}</a>({n} 件)</li>' for k, p, n in orgs]
+    ob.append(f'</ul><p class=m><a href="{BASE}topics.html">分野別・地域別</a></p>')
+    (SITE / "org" / "index.html").write_text(page("発注機関別の入札公告の一覧 | 入札の週報", "\n".join(ob), "org/index.html"), encoding="utf-8")
+    lastmod["org/index.html"] = lastmod[""]
     tb = ["<h1>分野別・地域別の入札公告</h1>",
           f"<p class=note>{MIN_ITEMS} 件以上たまった分野・地域だけ一覧のページを作っています。毎週月曜に自動で更新されます。</p><h2>分野別</h2><ul>"]
     tb += [f'<li><a href="{BASE}{p}">{e(k)}</a>({n} 件)</li>' for k, p, n in sorted(topics["kw"], key=lambda t: -t[2])]
     tb.append("</ul><h2>地域別</h2><ul>")
     tb += [f'<li><a href="{BASE}{p}">{e(k)}</a>({n} 件)</li>' for k, p, n in sorted(topics["pref"], key=lambda t: t[1])]
-    tb.append("</ul>")
+    tb.append(f'</ul><p><a href="{BASE}org/index.html">発注機関別の一覧もあります</a>({len(orgs)} 機関)。</p>')
     (SITE / "topics.html").write_text(page("分野別・地域別の入札公告 | 入札の週報", "\n".join(tb), "topics.html"), encoding="utf-8")
     lastmod["topics.html"] = lastmod[""]
     arch = "<h1>過去の週</h1><ul>" + "".join(
@@ -186,14 +220,14 @@ def main():
 <feed xmlns="http://www.w3.org/2005/Atom"><title>入札の週報(小さな IT・Web・翻訳の官公需)</title>
 <id>{BASE}</id><link href="{BASE}"/><link rel="self" href="{BASE}feed.xml"/><updated>{latest['fetched_at']}</updated>
 <author><name>jp-tender-weekly</name></author>{entries}</feed>""", encoding="utf-8")
-    urls = ["", "topics.html", "archive.html", "about.html"] + [t[1] for t in topics["kw"] + topics["pref"]] + [f"weeks/{w['week']}.html" for w in weeks]
+    urls = ["", "topics.html", "archive.html", "about.html", "org/index.html"] + [t[1] for t in topics["kw"] + topics["pref"] + orgs] + [f"weeks/{w['week']}.html" for w in weeks]
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
         "".join(f"<url><loc>{BASE}{p}</loc>" + (f"<lastmod>{lastmod[p]}</lastmod>" if p in lastmod else "") + "</url>" for p in urls) + "</urlset>", encoding="utf-8")
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n", encoding="utf-8")
     (SITE / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
     status = {"built_at": now, "latest_week": latest["week"], "latest_end": latest["end"],
               "latest_items": len(latest["items"]), "weeks": len(weeks), "analytics": bool(GC),
-              "pages": len(urls), "landing_pages": len(topics["kw"]) + len(topics["pref"]), "indexnow_key": INDEXNOW_KEY}
+              "pages": len(urls), "landing_pages": len(topics["kw"]) + len(topics["pref"]) + len(orgs), "indexnow_key": INDEXNOW_KEY}
     (SITE / "status.json").write_text(json.dumps(status, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(status, ensure_ascii=False))
 
