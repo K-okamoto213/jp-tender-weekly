@@ -233,11 +233,13 @@ def main():
         gl.append((g_path, g_short, g_desc))
     gb = "<h1>入札の基礎知識</h1><p class=note>入札・随意契約・参加資格の基本を、法令・省庁・調達ポータルの公開資料だけを出典にして整理しています(確認日つき)。</p><ul>" + "".join(
         f'<li><a href="{BASE}{p}">{e(n)}</a> — {e(d)}</li>' for p, n, d in gl) + "</ul>"
+    gb += f'<p>週ごとの案件の一覧は<a href="{BASE}archive.html">過去の週</a>、分野別・地域別は<a href="{BASE}topics.html">分野別・地域別</a>にあります。</p>'
     (SITE / "guide" / "index.html").write_text(page("入札の基礎知識(少額随意契約・統一資格) | 入札の週報", gb, "guide/index.html"), encoding="utf-8")
     lastmod["guide/index.html"] = guides.CHECKED
     guide_urls = ["guide/index.html"] + [g[0] for g in gl]
     arch = "<h1>過去の週</h1><ul>" + "".join(
         f'<li><a href="{BASE}weeks/{w["week"]}.html">{w["start"]} 〜 {w["end"]}</a>({len(w["items"])} 件)</li>' for w in weeks) + "</ul>"
+    arch += f'<p>入札の制度の基本(少額随意契約の基準額・全省庁統一資格)は<a href="{BASE}guide/index.html">入札の基礎知識</a>にまとめています。</p>'
     (SITE / "archive.html").write_text(page("過去の週 | 入札の週報", arch, "archive.html"), encoding="utf-8")
     lastmod["archive.html"] = lastmod[""]
     lastmod["about.html"] = lastmod[""]
