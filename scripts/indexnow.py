@@ -23,9 +23,17 @@ if "--send" not in sys.argv:
     sys.exit(0)
 req = urllib.request.Request("https://api.indexnow.org/indexnow", data=json.dumps(payload).encode(),
                              headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": "site-indexnow"})
+def report(code, extra=""):
+    # 応答コードを必ずログに出す。200/202 以外は Actions の警告注釈にする(公開自体は止めない=終了コード 0)。
+    print("IndexNow HTTP", code, extra)
+    if code not in (200, 202):
+        print(f"::warning title=IndexNow::HTTP {code}(200/202 以外。公開は成功のまま){extra}")
+
+
 try:
     with urllib.request.urlopen(req, timeout=60) as r:
-        print("IndexNow HTTP", r.status)  # 200/202 = 受理
+        report(r.status)  # 200/202 = 受理
 except urllib.error.HTTPError as ex:
-    print("IndexNow HTTP", ex.code, ex.read()[:200])
-    sys.exit(1)
+    report(ex.code, str(ex.read()[:200]))
+except Exception as ex:  # 通信失敗など
+    report("error", f"{type(ex).__name__}: {ex}")
