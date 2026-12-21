@@ -1,10 +1,10 @@
 {
  "files": {
   "successful_bid_record_info_all_2026.zip": {
-   "sha256": "bc930a261085e02951e17f5172317b591434360043d3775f9c2d1fb91ad1b1a8",
-   "rows": 19270
+   "sha256": "f4721e22500c65b4ba9a98d97eacbabde548f7ad9552ad5ab0aede258648d618",
+   "rows": 19733
   }
  },
- "fetched_at": "2026-12-20",
+ "fetched_at": "2026-12-21",
  "source": "調達ポータル 落札実績オープンデータ https://www.p-portal.go.jp/"
 }
