@@ -10,6 +10,7 @@ import datetime, hashlib, html, json, os, pathlib, collections, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import awards  # 落札結果のページ(調達ポータルの落札実績オープンデータ)
+import guides  # 入札の基礎知識(法令・省庁・調達ポータルの公開資料だけ、t_83681024)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
@@ -56,10 +57,11 @@ def page(title, body, path, desc=DESC, ld=None):
 <meta name="twitter:card" content="summary">{f'<meta name="google-site-verification" content="{e(GSV)}">' if GSV else ""}
 <link rel="canonical" href="{BASE}{path}"><link rel="alternate" type="application/atom+xml" href="{BASE}feed.xml" title="入札の週報">
 <style>{CSS}</style>{ldj}{analytics()}</head><body>
-<nav><a href="{BASE}">最新の週</a><a href="{BASE}archive.html">過去の週</a><a href="{BASE}topics.html">分野別・地域別</a><a href="{BASE}award/index.html">落札結果</a><a href="{BASE}feed.xml">RSS(Atom)</a><a href="{BASE}about.html">このサイトについて</a></nav>
+<nav><a href="{BASE}">最新の週</a><a href="{BASE}archive.html">過去の週</a><a href="{BASE}topics.html">分野別・地域別</a><a href="{BASE}award/index.html">落札結果</a><a href="{BASE}guide/index.html">入札の基礎知識</a><a href="{BASE}feed.xml">RSS(Atom)</a><a href="{BASE}about.html">このサイトについて</a></nav>
 {body}
 <footer>出典: <a href="https://www.kkj.go.jp/s/">官公需情報ポータルサイト</a>(中小企業庁)の検索API を用いて作成しています。
 ポータルは発注機関の公告のすべての掲載を保証しておらず、このサイトも同様です。入札の参加の前に、必ず各発注機関の原文を確認してください。
+解説ページ(入札の基礎知識)は公的資料から作成し、確認日を記載しています。同じ運営のサイト: <a href="https://k-okamoto213.github.io/">公開サイト一覧</a> / <a href="https://k-okamoto213.github.io/invoice-soft-hikaku/">請求書ソフト比較</a>。
 このサイトは自動で生成しています(人の編集なし)。</footer></body></html>"""
 
 
@@ -214,6 +216,26 @@ def main():
     tb.append(f'</ul><p><a href="{BASE}org/index.html">発注機関別の一覧もあります</a>({len(orgs)} 機関)。</p>' + aw_note)
     (SITE / "topics.html").write_text(page("分野別・地域別の入札公告 | 入札の週報", "\n".join(tb), "topics.html"), encoding="utf-8")
     lastmod["topics.html"] = lastmod[""]
+    # 入札の基礎知識(guides.py。一次資料の出典・確認日つき)
+    (SITE / "guide").mkdir(exist_ok=True)
+    gl = []
+    for g_path, g_short, g_h1, g_desc, g_body, g_cites in guides.guides(BASE):
+        g_ld = {"@context": "https://schema.org", "@graph": [
+            {"@type": "Article", "headline": g_h1, "inLanguage": "ja", "datePublished": guides.CHECKED, "dateModified": guides.CHECKED,
+             "description": g_desc, "author": {"@type": "Organization", "name": "jp-tender-weekly"}, "mainEntityOfPage": BASE + g_path,
+             "citation": [{"@type": "WebPage", "name": n, "url": u} for n, u in g_cites]},
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "入札の週報", "item": BASE},
+                {"@type": "ListItem", "position": 2, "name": "入札の基礎知識", "item": BASE + "guide/index.html"},
+                {"@type": "ListItem", "position": 3, "name": g_short, "item": BASE + g_path}]}]}
+        (SITE / g_path).write_text(page(g_h1 + " | 入札の週報", g_body, g_path, desc=g_desc, ld=g_ld), encoding="utf-8")
+        lastmod[g_path] = guides.CHECKED
+        gl.append((g_path, g_short, g_desc))
+    gb = "<h1>入札の基礎知識</h1><p class=note>入札・随意契約・参加資格の基本を、法令・省庁・調達ポータルの公開資料だけを出典にして整理しています(確認日つき)。</p><ul>" + "".join(
+        f'<li><a href="{BASE}{p}">{e(n)}</a> — {e(d)}</li>' for p, n, d in gl) + "</ul>"
+    (SITE / "guide" / "index.html").write_text(page("入札の基礎知識(少額随意契約・統一資格) | 入札の週報", gb, "guide/index.html"), encoding="utf-8")
+    lastmod["guide/index.html"] = guides.CHECKED
+    guide_urls = ["guide/index.html"] + [g[0] for g in gl]
     arch = "<h1>過去の週</h1><ul>" + "".join(
         f'<li><a href="{BASE}weeks/{w["week"]}.html">{w["start"]} 〜 {w["end"]}</a>({len(w["items"])} 件)</li>' for w in weeks) + "</ul>"
     (SITE / "archive.html").write_text(page("過去の週 | 入札の週報", arch, "archive.html"), encoding="utf-8")
@@ -235,7 +257,7 @@ def main():
 <feed xmlns="http://www.w3.org/2005/Atom"><title>入札の週報(小さな IT・Web・翻訳の官公需)</title>
 <id>{BASE}</id><link href="{BASE}"/><link rel="self" href="{BASE}feed.xml"/><updated>{latest['fetched_at']}</updated>
 <author><name>jp-tender-weekly</name></author>{entries}</feed>""", encoding="utf-8")
-    urls = ["", "topics.html", "archive.html", "about.html", "org/index.html"] + [t[1] for t in topics["kw"] + topics["pref"] + orgs] + list(award_pages) + [f"weeks/{w['week']}.html" for w in weeks]
+    urls = ["", "topics.html", "archive.html", "about.html", "org/index.html"] + guide_urls + [t[1] for t in topics["kw"] + topics["pref"] + orgs] + list(award_pages) + [f"weeks/{w['week']}.html" for w in weeks]
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
         "".join(f"<url><loc>{BASE}{p}</loc>" + (f"<lastmod>{lastmod[p]}</lastmod>" if p in lastmod else "") + "</url>" for p in urls) + "</urlset>", encoding="utf-8")
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n", encoding="utf-8")
