@@ -1,0 +1,1647 @@
+{
+ "week": "2026-W52",
+ "start": "2026-12-21",
+ "end": "2026-12-27",
+ "fetched_at": "2026-12-28T16:20:15+09:00",
+ "source": "官公需情報ポータルサイト検索API https://www.kkj.go.jp/s/",
+ "keywords": [
+  "ホームページ",
+  "ウェブサイト",
+  "システム開発",
+  "システム改修",
+  "アプリ",
+  "翻訳",
+  "多言語",
+  "データ入力",
+  "データ化",
+  "生成AI",
+  "AI",
+  "RPA",
+  "動画制作",
+  "SNS",
+  "デジタル化",
+  "DX",
+  "情報システム",
+  "ソフトウェア",
+  "クラウド",
+  "運用保守",
+  "ネットワーク"
+ ],
+ "api_hits": {
+  "ホームページ": 3,
+  "ウェブサイト": 2,
+  "システム開発": 2,
+  "システム改修": 2,
+  "アプリ": 3,
+  "翻訳": 9,
+  "多言語": 0,
+  "データ入力": 1,
+  "データ化": 1,
+  "生成AI": 1,
+  "AI": 10,
+  "RPA": 0,
+  "動画制作": 2,
+  "SNS": 2,
+  "デジタル化": 0,
+  "DX": 0,
+  "情報システム": 16,
+  "ソフトウェア": 23,
+  "クラウド": 7,
+  "運用保守": 19,
+  "ネットワーク": 27
+ },
+ "items": [
+  {
+   "name": "【海上保安庁 庁3】灯火監視機構ほか１件運用保守業務",
+   "date": "2026-12-21",
+   "org": "国土交通省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "ソフトウェアの使用許諾権",
+   "date": "2026-12-21",
+   "org": "国立大学法人九州大学",
+   "pref": "福岡県",
+   "city": "福岡市",
+   "proc": "",
+   "uri": "https://chotatsu.jimu.kyushu-u.ac.jp/data/g_files/20261221_%E5%85%A5%E6%9C%AD_%E7%AC%AC35%E5%8F%B7_1529.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "電子カルテ及び重症部門システム連携業務支援AIシステム 一式",
+   "date": "2026-12-21",
+   "org": "国立大学法人島根大学",
+   "pref": "島根県",
+   "city": "松江市",
+   "proc": "",
+   "uri": "https://www.shimane-u.ac.jp/_files/00448857/20261221kounyuuAIsisutemu.pdf",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "東京大学ウイルス対策ソフトウェア包括ライセンス 一式",
+   "date": "2026-12-21",
+   "org": "国立大学法人東京大学",
+   "pref": "東京都",
+   "city": "文京区",
+   "proc": "",
+   "uri": "https://www.u-tokyo.ac.jp/content/400302767.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "東京大学情報ネットワークシステム保守業務 一式",
+   "date": "2026-12-21",
+   "org": "国立大学法人東京大学",
+   "pref": "東京都",
+   "city": "文京区",
+   "proc": "",
+   "uri": "https://www.u-tokyo.ac.jp/content/400302761.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "数値解析ソフトウェア包括ライセンス 一式",
+   "date": "2026-12-21",
+   "org": "国立大学法人東京工業大学",
+   "pref": "東京都",
+   "city": "目黒区",
+   "proc": "",
+   "uri": "http://www.zaimu.titech.ac.jp/keiyaku/kanren/koukoku/wpsys/wp-content/uploads/%E6%95%B0%E5%80%A4%E8%A7%A3%E6%9E%90%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E5%8C%85%E6%8B%AC%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-%E4%B8%80%E5%BC%8F_R8.12.21-R9.2.9.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "オンラインクラウドストレージサービス利用ライセンス",
+   "date": "2026-12-21",
+   "org": "国立大学法人秋田大学",
+   "pref": "秋田県",
+   "city": "秋田市",
+   "proc": "",
+   "uri": "https://www.akita-u.ac.jp/honbu/info/pdf/r8/r81221.pdf",
+   "price": null,
+   "kws": [
+    "クラウド"
+   ]
+  },
+  {
+   "name": "数値解析ソフトウェア包括ライセンス一式",
+   "date": "2026-12-21",
+   "org": "国立大学法人筑波大学",
+   "pref": "茨城県",
+   "city": "つくば市",
+   "proc": "",
+   "uri": "https://zaimuhp2.sec.tsukuba.ac.jp/edit-ad/wp-content/uploads/68e475eb4bbc963d398459cc0c0187f9.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "2027年度クラウドセキュリティ診断サービスの保守",
+   "date": "2026-12-21",
+   "org": "国立研究開発法人宇宙航空研究開発機構",
+   "pref": "東京都",
+   "city": "調布市",
+   "proc": "",
+   "uri": "https://stage.tksc.jaxa.jp/compe/comp/FY2026-0205.pdf",
+   "price": null,
+   "kws": [
+    "クラウド"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】高速炉実証炉開発のための翻訳業務等に係る労働者派遣契約",
+   "date": "2026-12-21",
+   "org": "国立研究開発法人日本原子力研究開発機構大洗",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0903C00128.pdf",
+   "price": null,
+   "kws": [
+    "翻訳"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】人事・給与システムの運用・保守及び個人情報提供システムの運用・保守に関する労働者派遣契約",
+   "date": "2026-12-21",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0901C00239.pdf",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】基幹ネットワークシステム等の運用業務請負契約",
+   "date": "2026-12-21",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00315.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】拠点ネットワーク最適化業務に係る労働者派遣契約",
+   "date": "2026-12-21",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00324.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "（RE-00129）国際核融合エネルギー研究センター事業用 基盤ネットワーク保守契約【掲載期間：2026年12月21日～2027年2月11日】",
+   "date": "2026-12-21",
+   "org": "国立研究開発法人量子科学技術研究開発機構本部・放射線医学総合研究所",
+   "pref": "千葉県",
+   "city": "千葉市",
+   "proc": "一般競争入札",
+   "uri": "https://www.qst.go.jp/uploaded/attachment/54666.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "（RE-00658）BA計画に基づく六ヶ所ネットワーク構築運用支援業務請負契約【掲載期間：2026年12月21日～2027年2月9日】",
+   "date": "2026-12-21",
+   "org": "国立研究開発法人量子科学技術研究開発機構本部・放射線医学総合研究所",
+   "pref": "千葉県",
+   "city": "千葉市",
+   "proc": "一般競争入札",
+   "uri": "https://www.qst.go.jp/uploaded/attachment/54325.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "【県立病院課】山形県立病院総合医療情報システムに係る情報機器の売払（令和9年1月13日入札）",
+   "date": "2026-12-21",
+   "org": "山形県",
+   "pref": "山形県",
+   "city": "",
+   "proc": "",
+   "uri": "https://www.pref.yamagata.jp/documents/55786/01koukoku.pdf",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "AI−OCR使用契約",
+   "date": "2026-12-21",
+   "org": "栃木県佐野市",
+   "pref": "栃木県",
+   "city": "佐野市",
+   "proc": "",
+   "uri": "https://www.city.sano.lg.jp/material/files/group/18/081221a01.pdf",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "訟務情報システムの運用支援・保守管理業務の請負 一式",
+   "date": "2026-12-21",
+   "org": "法務省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "【公募型プロポーザル】湖南市新庁舎情報ネットワーク等構築業務委託にかかるプロポーザルの実施について",
+   "date": "2026-12-21",
+   "org": "滋賀県湖南市",
+   "pref": "滋賀県",
+   "city": "湖南市",
+   "proc": "",
+   "uri": "https://www.city.shiga-konan.lg.jp/material/files/group/6/1_Youryou.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "病院情報システム運用・管理業務入札の実施について",
+   "date": "2026-12-21",
+   "org": "独立行政法人労働者健康安全機構九州労災病院 門司メディカルセンター",
+   "pref": "福岡県",
+   "city": "北九州市",
+   "proc": "",
+   "uri": "https://www.mojih.johas.go.jp/information/481/detail",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "令和8～13年度 債務負担行為 村立小中学校ICT環境整備事業 GIGAスクール端末ソフトウェア使用料契約",
+   "date": "2026-12-21",
+   "org": "福島県西郷村",
+   "pref": "福島県",
+   "city": "西郷村",
+   "proc": "",
+   "uri": "https://www.vill.nishigo.fukushima.jp/material/files/group/3/nyuusatukoukoku20261221koukoku37shuusei.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "令和9年度JaLC2・書誌同定JLCシステムのソフトウェアサポート利用権の購入 一式",
+   "date": "2026-12-21",
+   "org": "科学技術振興機構様",
+   "pref": "",
+   "city": "",
+   "proc": "",
+   "uri": "https://choutatsu.jst.go.jp/kankouju/46_2026_204.html",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "操作記録監査ソフトウェア保守 一式",
+   "date": "2026-12-21",
+   "org": "科学技術振興機構様",
+   "pref": "",
+   "city": "",
+   "proc": "",
+   "uri": "https://choutatsu.jst.go.jp/kankouju/46_2026_194.html",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "【中企庁】令和9年度地域経済分析システム（RESAS）運用保守業務",
+   "date": "2026-12-21",
+   "org": "経済産業省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "イラスト描画・編集等ソフトウェア購入",
+   "date": "2026-12-22",
+   "org": "国土交通省",
+   "pref": "北海道",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "令和９年度 中部地方整備局防災通信ネットワーク監視業務",
+   "date": "2026-12-22",
+   "org": "国土交通省",
+   "pref": "愛知県",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "令和９年度 中部地方整備局通信ネットワーク監視業務",
+   "date": "2026-12-22",
+   "org": "国土交通省中部地方整備局",
+   "pref": "愛知県",
+   "city": "名古屋市",
+   "proc": "",
+   "uri": "https://www.cbr.mlit.go.jp/contract/buppin/bukoukoku/data/pdf/qk796XkSG220261221_2.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "イラスト描画・編集等ソフトウェア購入 (PDF:212KB)",
+   "date": "2026-12-22",
+   "org": "国土交通省北海道開発局",
+   "pref": "北海道",
+   "city": "札幌市",
+   "proc": "一般競争入札",
+   "uri": "https://www.hkd.mlit.go.jp/ky/ki/kaikei/jtfkjs0000003o8b-att/espa6i000000039g.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "一般競争入札「アプリケーションソフト」の購入",
+   "date": "2026-12-22",
+   "org": "国家公安委員会（警察庁）徳島県警察",
+   "pref": "徳島県",
+   "city": "徳島市",
+   "proc": "",
+   "uri": "https://www.police.pref.tokushima.jp/./wp-content/uploads/post49364/u1t20261218cccn620.pdf",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "一般競争入札「徳島県警察ＡＩ議事録作成ソフトウェアの購入」",
+   "date": "2026-12-22",
+   "org": "国家公安委員会（警察庁）徳島県警察",
+   "pref": "徳島県",
+   "city": "徳島市",
+   "proc": "",
+   "uri": "https://www.police.pref.tokushima.jp/./wp-content/uploads/post49366/u1t20261218cogde05.pdf",
+   "price": null,
+   "kws": [
+    "AI",
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "統計解析ソフトウェア 一式",
+   "date": "2026-12-22",
+   "org": "国立大学法人筑波大学",
+   "pref": "茨城県",
+   "city": "つくば市",
+   "proc": "",
+   "uri": "https://zaimuhp2.sec.tsukuba.ac.jp/edit-ad/wp-content/uploads/1b32585804d5e09a4c82693309bfa23d.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "名刺情報データ化共有サービスの調達",
+   "date": "2026-12-22",
+   "org": "国立研究開発法人新エネルギー・産業技術総合開発機構",
+   "pref": "神奈川県",
+   "city": "川崎市",
+   "proc": "一般競争入札",
+   "uri": "https://www.nedo.go.jp/content/800077195.pdf",
+   "price": null,
+   "kws": [
+    "データ化"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】J-PARC中性子実験サーバー・ネットワークの更新 および維持管理に関する労働者派遣契約",
+   "date": "2026-12-22",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00350.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】J-PARC制御ネットワークの更新および維持管理に関する労働者派遣契約",
+   "date": "2026-12-22",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00113.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】保安教育・訓練管理システム及び部内ネットワーク等の整備・運用等に係る労働者派遣契約",
+   "date": "2026-12-22",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00526.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "令和８年度AIを活用したシステムに係るソースコードの脆弱性支援業務",
+   "date": "2026-12-22",
+   "org": "宮内庁",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "翻訳及び校閲業務（単価契約）",
+   "date": "2026-12-22",
+   "org": "最高裁判所",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "翻訳"
+   ]
+  },
+  {
+   "name": "文書管理システムの更新及び運用保守業務（PDF：174KB）",
+   "date": "2026-12-22",
+   "org": "独立行政法人国立印刷局",
+   "pref": "",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.npb.go.jp/zyohoteikyo/finance/nyusatu/seifu.files/20261222bunsyokanri.pdf",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "政府統計共同利用システムの設計開発、運用保守及びサービス提供",
+   "date": "2026-12-22",
+   "org": "独立行政法人統計センター",
+   "pref": "東京都",
+   "city": "新宿区",
+   "proc": "",
+   "uri": "https://www.nstac.go.jp/sys/files/nyusatsu20261222.pdf",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "令和8～13年度 債務負担行為 村立小中学校ICT環境整備事業 GIGAスクール端末ソフトウェア使用料契約",
+   "date": "2026-12-22",
+   "org": "福島県西郷村",
+   "pref": "福島県",
+   "city": "西郷村",
+   "proc": "",
+   "uri": "https://www.vill.nishigo.fukushima.jp/material/files/group/3/nyuusatukoukoku20261221koukoku37shuusei2.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "共通IT基盤(パブリッククラウド版)Microsoft Azure 利用契約の調達 一式",
+   "date": "2026-12-22",
+   "org": "科学技術振興機構様",
+   "pref": "",
+   "city": "",
+   "proc": "",
+   "uri": "https://choutatsu.jst.go.jp/kankouju/46_2026_187.html",
+   "price": null,
+   "kws": [
+    "クラウド"
+   ]
+  },
+  {
+   "name": "CTデータ保存用ネットワークストレージ(NAS)の購入にかかる条件付き一般競争入札を行います",
+   "date": "2026-12-23",
+   "org": "佐賀県",
+   "pref": "佐賀県",
+   "city": "",
+   "proc": "",
+   "uri": "https://www.pref.saga.lg.jp/kiji003122422/3_122422_up_68dx8jw3.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "公益認定等総合情報システムの公益法人データ作成等業務",
+   "date": "2026-12-23",
+   "org": "内閣府",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "ハローワーク雇用保険業務に関する令和９～10年度法制度改正（教育訓練休暇給付）対応に伴う新規システム開発業務一式",
+   "date": "2026-12-23",
+   "org": "厚生労働省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "システム開発"
+   ]
+  },
+  {
+   "name": "令和９年度薬事工業生産動態統計システム運用保守等一式",
+   "date": "2026-12-23",
+   "org": "厚生労働省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "障害福祉関係手続共通化システムの改修・運用保守・移行支援【フェーズ２】一式（令和９年度）",
+   "date": "2026-12-23",
+   "org": "厚生労働省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "令和８－９年度 道路情報システム修繕",
+   "date": "2026-12-23",
+   "org": "国土交通省",
+   "pref": "香川県",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "航空従事者基盤システムe-Govオンライン申請対応システム改修",
+   "date": "2026-12-23",
+   "org": "国土交通省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "システム改修"
+   ]
+  },
+  {
+   "name": "航空従事者基盤システムｅ−Ｇｏｖオンライン申請対応システム改修",
+   "date": "2026-12-23",
+   "org": "国土交通省航空局",
+   "pref": "東京都",
+   "city": "千代田区",
+   "proc": "",
+   "uri": "https://www.mlit.go.jp/common/002052076.pdf",
+   "price": null,
+   "kws": [
+    "システム改修"
+   ]
+  },
+  {
+   "name": "情報システムに係る見積精査技能講習会",
+   "date": "2026-12-23",
+   "org": "国家公安委員会（警察庁）",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】令和9年度 財務・契約系情報システムVer.5用サーバ機器及びミドルウェアの保守契約",
+   "date": "2026-12-23",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00019.pdf",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "財務会計申請システムの運用・保守",
+   "date": "2026-12-23",
+   "org": "国立研究開発法人産業技術総合研究所",
+   "pref": "東京都",
+   "city": "千代田区",
+   "proc": "",
+   "uri": "https://www.aist.go.jp/aist_j/procure/supplyinfo/pub/detail/EP1CW74M",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "（RE-00133）2027年度分NanoTerasu加速器制御ネットワーク機器等の保守【掲載期間：2026年12月23日～2027年2月11日】",
+   "date": "2026-12-23",
+   "org": "国立研究開発法人量子科学技術研究開発機構本部・放射線医学総合研究所",
+   "pref": "千葉県",
+   "city": "千葉市",
+   "proc": "一般競争入札",
+   "uri": "https://www.qst.go.jp/uploaded/attachment/54588.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "新潟市文書管理システムソフトウェア賃貸借及び保守業務(PDF:7,122KB)",
+   "date": "2026-12-23",
+   "org": "新潟県新潟市",
+   "pref": "新潟県",
+   "city": "新潟市",
+   "proc": "",
+   "uri": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku82.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "新潟市財務会計システムソフトウェア賃貸借及び保守業務(PDF:9,407KB)",
+   "date": "2026-12-23",
+   "org": "新潟県新潟市",
+   "pref": "新潟県",
+   "city": "新潟市",
+   "proc": "",
+   "uri": "https://www.city.niigata.lg.jp/business/keiyaku/keiyaku_top/kokoku/reiwa08-wto-koukoku.files/08wto-koukoku80.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "「動画制作支援業務委託」公募型プロポーザルの実施について",
+   "date": "2026-12-23",
+   "org": "東京都世田谷区",
+   "pref": "東京都",
+   "city": "世田谷区",
+   "proc": "",
+   "uri": "https://www.city.setagaya.lg.jp/documents/37822/01_jissiyoryo.pdf",
+   "price": null,
+   "kws": [
+    "動画制作"
+   ]
+  },
+  {
+   "name": "【公募型プロポーザル】SNSを活用したこころの悩み相談等業務委託",
+   "date": "2026-12-23",
+   "org": "熊本県熊本市",
+   "pref": "熊本県",
+   "city": "熊本市",
+   "proc": "",
+   "uri": "https://www.city.kumamoto.jp/kiji00326144/3_26144_529260_up_yruqcaet.pdf",
+   "price": null,
+   "kws": [
+    "SNS"
+   ]
+  },
+  {
+   "name": "ウェブアプリケーションファイアウォール（ＷＡＦ）サービス等提供業務契約［PDF：154KB］",
+   "date": "2026-12-23",
+   "org": "独立行政法人家畜改良センター",
+   "pref": "福島県",
+   "city": "西郷村",
+   "proc": "",
+   "uri": "https://www.nlbc.go.jp/dcec56bd523e6d5d65638566edacc812b3b3408b.pdf",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "業務用ソフトウェア（Adobe Acrobat Pro）の調達",
+   "date": "2026-12-23",
+   "org": "独立行政法人経済産業研究所",
+   "pref": "東京都",
+   "city": "千代田区",
+   "proc": "",
+   "uri": "https://www.rieti.go.jp/jp/procurement/261223/",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "Prisma Access導入に向けた機構ネットワークの詳細設計業務に係る一般競争入札（最低価格落札方式）の実施について（公告期限：令和9年1月27日）",
+   "date": "2026-12-23",
+   "org": "独立行政法人農畜産業振興機構",
+   "pref": "東京都",
+   "city": "港区",
+   "proc": "",
+   "uri": "https://www.alic.go.jp/content/001297141.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "スペクトルアナライザMS2830A用ISDB-Tmm解析ソフトウェア（ISDB-T限定）ほか2点の購入",
+   "date": "2026-12-23",
+   "org": "総務省中国総合通信局",
+   "pref": "広島県",
+   "city": "広島市",
+   "proc": "",
+   "uri": "https://www.soumu.go.jp/main_content/001108508.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "令和７年度 防災情報ネットワーク事業 データ転送装置（北淡路地区）改修",
+   "date": "2026-12-23",
+   "org": "農林水産省",
+   "pref": "京都府",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "令和７年度 防災情報ネットワーク事業 データ転送装置（巨椋池地区）改修",
+   "date": "2026-12-23",
+   "org": "農林水産省",
+   "pref": "京都府",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "令和７年度 防災情報ネットワーク事業 データ転送装置（野洲川地区）改修",
+   "date": "2026-12-23",
+   "org": "農林水産省",
+   "pref": "京都府",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "勤務時間管理システムの運用・保守業務 一式",
+   "date": "2026-12-23",
+   "org": "金融庁",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "【海上保安庁 庁266】ソフトウェア一式ほか４点買入",
+   "date": "2026-12-24",
+   "org": "国土交通省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】GISソフトウェア(ArcGIS)ライセンスの取得",
+   "date": "2026-12-24",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0901C00233.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】令和9年度財務・契約系情報システムの運用に関わる業務請負契約",
+   "date": "2026-12-24",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00008.pdf",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】令和９年度ＢＥ資源・処分システム開発部許認可業務等に係る労働者派遣契約",
+   "date": "2026-12-24",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00448.pdf",
+   "price": null,
+   "kws": [
+    "システム開発"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】原子力施設におけるネットワーク整備運営等に係る業務請負",
+   "date": "2026-12-24",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00485.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】機構共用サーバシステム及び大洗ネットワークシステム等の運用業務",
+   "date": "2026-12-24",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00322.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】生成AIを用いた確率論的リスク評価に関する労働者派遣契約",
+   "date": "2026-12-24",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00677.pdf",
+   "price": null,
+   "kws": [
+    "生成AI",
+    "AI"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】大熊分析・研究センターにおけるネットワークの設計・管理・運用に係る労働者派遣契約",
+   "date": "2026-12-24",
+   "org": "国立研究開発法人日本原子力研究開発機構福島",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0912C00027.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "（RE-00957）IFMIF/EVEDA原型加速器機器ネットワーク構築運用及び連携運用業務１名の派遣【掲載期間：2026-12-24～2027-1-25】",
+   "date": "2026-12-24",
+   "org": "国立研究開発法人量子科学技術研究開発機構核融合エネルギー研究開発部門六ヶ所核融合研究所",
+   "pref": "青森県",
+   "city": "六ヶ所村",
+   "proc": "一般競争入札",
+   "uri": "https://www.qst.go.jp/uploaded/attachment/54592.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "新電子調達システム構築及び運用・保守業務の調達仕様書案に対する意見招請に関する公告",
+   "date": "2026-12-24",
+   "org": "岐阜県",
+   "pref": "岐阜県",
+   "city": "",
+   "proc": "",
+   "uri": "https://www.pref.gifu.lg.jp/uploaded/attachment/529374.pdf",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "【一般：入札公告】ホテル業務システム（クラウドサービス）の利用にかかるLAN敷設の現地調査及び切替方式の検討",
+   "date": "2026-12-24",
+   "org": "日本私立学校振興・共済事業団",
+   "pref": "東京都",
+   "city": "千代田区",
+   "proc": "",
+   "uri": "https://www.pmac.shigaku.go.jp/annai/joho/choutatsu/nyusatukoukoku/f605150000001uwe-att/koukoku_2081224.pdf",
+   "price": null,
+   "kws": [
+    "クラウド"
+   ]
+  },
+  {
+   "name": "血流解析ソフトウェア（ＱＦＲ）賃貸借",
+   "date": "2026-12-24",
+   "org": "独立行政法人労働者健康安全機構福島労災病院",
+   "pref": "福島県",
+   "city": "いわき市",
+   "proc": "",
+   "uri": "https://www.fukushimah.johas.go.jp/file/procurement/tender202612-17.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "令和８年１２月２４日 次期研修支援システム構築・運用・保守業務（職業大）",
+   "date": "2026-12-24",
+   "org": "独立行政法人高齢・障害・求職者雇用支援機構職業能力開発総合大学校",
+   "pref": "東京都",
+   "city": "小平市",
+   "proc": "",
+   "uri": "https://www.uitec.jeed.go.jp/topics/tender/ka7cok0000005u3v-att/1224-01.pdf",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "令和9年度「Science Japan」日本語科学技術記事の英語翻訳・ネイティブチェック業務 一式",
+   "date": "2026-12-24",
+   "org": "科学技術振興機構様",
+   "pref": "",
+   "city": "",
+   "proc": "",
+   "uri": "https://choutatsu.jst.go.jp/kankouju/47_2026_45.html",
+   "price": null,
+   "kws": [
+    "翻訳"
+   ]
+  },
+  {
+   "name": "金融データ分析のためのデータクラウド(Snowflake)に係るライセンスの購入 一式",
+   "date": "2026-12-24",
+   "org": "科学技術振興機構様",
+   "pref": "",
+   "city": "",
+   "proc": "",
+   "uri": "https://choutatsu.jst.go.jp/kankouju/46_2026_213.html",
+   "price": null,
+   "kws": [
+    "クラウド"
+   ]
+  },
+  {
+   "name": "令和７年度 防災情報ネットワーク事業 データ転送装置（加古川地区）改修",
+   "date": "2026-12-24",
+   "org": "農林水産省",
+   "pref": "京都府",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "令和７年度 防災情報ネットワーク事業 データ転送装置（大和高原北部地区）改修",
+   "date": "2026-12-24",
+   "org": "農林水産省",
+   "pref": "京都府",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "令和７年度 防災情報ネットワーク事業 データ転送装置（愛知川地区）改修",
+   "date": "2026-12-24",
+   "org": "農林水産省",
+   "pref": "京都府",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "フィジカルＡＩテストベッド構築に関する追加調査・分析等",
+   "date": "2026-12-25",
+   "org": "内閣府",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "ＡＩサミット日本招致に向けたＡＩ関連国際動向調査",
+   "date": "2026-12-25",
+   "org": "内閣府",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "データ入力業務請負契約一式（PDF：122KB）",
+   "date": "2026-12-25",
+   "org": "出入国在留管理庁東京出入国在留管理局",
+   "pref": "東京都",
+   "city": "港区",
+   "proc": "",
+   "uri": "https://www.moj.go.jp/isa/content/001475843.pdf",
+   "price": null,
+   "kws": [
+    "データ入力"
+   ]
+  },
+  {
+   "name": "外国人出入国情報システム用タイトルシート作成請負契約（PDF：123KB）",
+   "date": "2026-12-25",
+   "org": "出入国在留管理庁東京出入国在留管理局",
+   "pref": "東京都",
+   "city": "港区",
+   "proc": "",
+   "uri": "https://www.moj.go.jp/isa/content/001475992.pdf",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "翻訳業務請負契約一式（PDF：104KB）",
+   "date": "2026-12-25",
+   "org": "出入国在留管理庁東京出入国在留管理局",
+   "pref": "東京都",
+   "city": "港区",
+   "proc": "",
+   "uri": "https://www.moj.go.jp/isa/content/001479045.pdf",
+   "price": null,
+   "kws": [
+    "翻訳"
+   ]
+  },
+  {
+   "name": "ハローワーク周知動画制作業務",
+   "date": "2026-12-25",
+   "org": "厚生労働省",
+   "pref": "沖縄県",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "動画制作"
+   ]
+  },
+  {
+   "name": "【国土地理院】令和９年度国土地理院情報システム管理の支援業務",
+   "date": "2026-12-25",
+   "org": "国土交通省",
+   "pref": "茨城県",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "人事・給与関係業務情報システム運用支援業務",
+   "date": "2026-12-25",
+   "org": "国土交通省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "Ｒ８統一河川情報システム製造及び据付調整１式",
+   "date": "2026-12-25",
+   "org": "国土交通省",
+   "pref": "大阪府",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "Ｒ８統一河川情報システム製造及び据付調整１式",
+   "date": "2026-12-25",
+   "org": "国土交通省近畿地方整備局",
+   "pref": "大阪府",
+   "city": "大阪市",
+   "proc": "一般競争入札",
+   "uri": "https://www.kkr.mlit.go.jp/n_info/ad/buppin-ekimu/a8aihh00000080nb-att/1225_r8touitukasenjouhousystem.pdf",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "SNS情報の収集・分析環境の提供外",
+   "date": "2026-12-25",
+   "org": "国家公安委員会（警察庁）",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "SNS"
+   ]
+  },
+  {
+   "name": "兵庫県警察ホームページ作成用端末装置賃貸借",
+   "date": "2026-12-25",
+   "org": "国家公安委員会（警察庁）兵庫県警察",
+   "pref": "兵庫県",
+   "city": "神戸市",
+   "proc": "",
+   "uri": "https://www.police.pref.hyogo.lg.jp/chotatu/kou_data/2026/B27010401.pdf",
+   "price": null,
+   "kws": [
+    "ホームページ"
+   ]
+  },
+  {
+   "name": "（一般競争入札公告）AI推論・開発用液冷デスクトップワークステーション購入",
+   "date": "2026-12-25",
+   "org": "国立研究開発法人医薬基盤・健康・栄養研究所",
+   "pref": "",
+   "city": "",
+   "proc": "",
+   "uri": "https://www.nibn.go.jp/procurement/2026/2026-1222-1302-46.html",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "（一般競争入札公告）AI推論・開発用液冷デスクトップワークステーション購入",
+   "date": "2026-12-25",
+   "org": "国立研究開発法人医薬基盤・健康・栄養研究所国立健康・栄養研究所",
+   "pref": "東京都",
+   "city": "新宿区",
+   "proc": "一般競争入札",
+   "uri": "https://www.nibn.go.jp/procurement/2026/2026-1222-1302-46.html",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "2027年度 全球地球観測データ処理制御システムおよび地球観測研究センター情報システム（ソフトウェア）の維持管理（温室効果ガス観測技術衛星（GOSAT）用）",
+   "date": "2026-12-25",
+   "org": "国立研究開発法人宇宙航空研究開発機構",
+   "pref": "東京都",
+   "city": "調布市",
+   "proc": "",
+   "uri": "https://stage.tksc.jaxa.jp/compe/comp/FY2026-0199.pdf",
+   "price": null,
+   "kws": [
+    "情報システム",
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】基幹ネットワークスイッチ等の保守契約",
+   "date": "2026-12-25",
+   "org": "国立研究開発法人日本原子力研究開発機構本部",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0902C00522.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "【電子入札】【電子契約】環境モニタリングのための地理空間情報解析ソフトウェア(ArcGIS)ライセンスの取得",
+   "date": "2026-12-25",
+   "org": "国立研究開発法人日本原子力研究開発機構福島",
+   "pref": "茨城県",
+   "city": "東海村",
+   "proc": "一般競争入札",
+   "uri": "https://keiyaku.jaea.go.jp/compe/02/pdf/0912C00062.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "（RE-00078）NanoTerasuの加速器ネットワークデータベースと 挿入光源制御システム等の維持管理に係る業務1名の派遣【掲載期間：2026年12月25日～2027年1月18日】",
+   "date": "2026-12-25",
+   "org": "国立研究開発法人量子科学技術研究開発機構本部・放射線医学総合研究所",
+   "pref": "千葉県",
+   "city": "千葉市",
+   "proc": "一般競争入札",
+   "uri": "https://www.qst.go.jp/uploaded/attachment/54630.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "（RE-00081）NanoTerasuの加速器ネットワークサーバーシステム等の維持管理に係る業務1名の派遣【掲載期間：2026年12月25日～2027年1月18日】",
+   "date": "2026-12-25",
+   "org": "国立研究開発法人量子科学技術研究開発機構本部・放射線医学総合研究所",
+   "pref": "千葉県",
+   "city": "千葉市",
+   "proc": "一般競争入札",
+   "uri": "https://www.qst.go.jp/uploaded/attachment/54639.pdf",
+   "price": null,
+   "kws": [
+    "ネットワーク"
+   ]
+  },
+  {
+   "name": "（RE-00082）NanoTerasuの電子ビームモニタ用ソフトウェアシステムの維持管理に係る業務1名の派遣【掲載期間：2026年12月25日～2027年1月18日】",
+   "date": "2026-12-25",
+   "org": "国立研究開発法人量子科学技術研究開発機構本部・放射線医学総合研究所",
+   "pref": "千葉県",
+   "city": "千葉市",
+   "proc": "一般競争入札",
+   "uri": "https://www.qst.go.jp/uploaded/attachment/54641.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "（RE-15090）歩行計測用アプリの開発【掲載期間：2026年12月25日～2027年1月20日】",
+   "date": "2026-12-25",
+   "org": "国立研究開発法人量子科学技術研究開発機構本部・放射線医学総合研究所",
+   "pref": "千葉県",
+   "city": "千葉市",
+   "proc": "一般競争入札",
+   "uri": "https://www.qst.go.jp/uploaded/attachment/54691.pdf",
+   "price": null,
+   "kws": [
+    "アプリ"
+   ]
+  },
+  {
+   "name": "令和９年度外国人向けウェブサイトの運用・保守業務",
+   "date": "2026-12-25",
+   "org": "復興庁",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "ウェブサイト",
+    "運用保守"
+   ]
+  },
+  {
+   "name": "（入札公告）令和９年度外国人向けウェブサイトの運用・保守業務［公告期間：令和８年12月25日～令和９年２月26日］",
+   "date": "2026-12-25",
+   "org": "復興庁",
+   "pref": "東京都",
+   "city": "千代田区",
+   "proc": "",
+   "uri": "https://www.reconstruction.go.jp/files/user/2026/12/20261225_kohkoku.pdf",
+   "price": null,
+   "kws": [
+    "ウェブサイト",
+    "運用保守"
+   ]
+  },
+  {
+   "name": "翻訳業務請負契約一式",
+   "date": "2026-12-25",
+   "org": "法務省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "翻訳"
+   ]
+  },
+  {
+   "name": "令和9年度メール誤送信防止ソフトウェア「CipherCraft/Mail 8」のライセンス調達業務（PDF:217 KB）",
+   "date": "2026-12-25",
+   "org": "独立行政法人中小企業基盤整備機構",
+   "pref": "東京都",
+   "city": "港区",
+   "proc": "",
+   "uri": "https://www.smrj.go.jp/procurement/bid/list/2026/hhka200000002vcw-att/20261225_nyusatsu01.pdf",
+   "price": null,
+   "kws": [
+    "ソフトウェア"
+   ]
+  },
+  {
+   "name": "病院情報システム一式及び保守業務委託",
+   "date": "2026-12-25",
+   "org": "独立行政法人国立病院機構東埼玉病院",
+   "pref": "埼玉県",
+   "city": "蓮田市",
+   "proc": "",
+   "uri": "https://higashisaitama.hosp.go.jp/pdf/procurement/nyusatsukoukoku_20261224.pdf",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  },
+  {
+   "name": "日本映画等映像配信プラットフォーム「JFF Theater」運用保守等業務",
+   "date": "2026-12-25",
+   "org": "独立行政法人国際交流基金",
+   "pref": "東京都",
+   "city": "新宿区",
+   "proc": "",
+   "uri": "https://www.jpf.go.jp/assets/attachmentfile/attachmentfile-file-6902.pdf",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "大学ポートレートの海外向け情報発信システム 令和９年度運用・保守業務 一式",
+   "date": "2026-12-25",
+   "org": "独立行政法人大学改革支援・学位授与機構",
+   "pref": "東京都",
+   "city": "小平市",
+   "proc": "",
+   "uri": "https://www.niad.ac.jphttps://www.niad.ac.jp/media-download/11410/1a4f7a5a1ec96492/PDF/",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "本部 海技教育機構ホームページ・CMS 運用保守等業務",
+   "date": "2026-12-25",
+   "org": "独立行政法人海技教育機構",
+   "pref": "神奈川県",
+   "city": "横浜市",
+   "proc": "一般競争入札",
+   "uri": "https://www.jmets.ac.jp/procurement/l737n700000006mx-att/l737n700000006nm.pdf",
+   "price": null,
+   "kws": [
+    "ホームページ",
+    "運用保守"
+   ]
+  },
+  {
+   "name": "外部故障診断装置の開発に係る技術情報を保管・提供するための外部クラウドサービスの利用",
+   "date": "2026-12-25",
+   "org": "独立行政法人自動車技術総合機構",
+   "pref": "東京都",
+   "city": "新宿区",
+   "proc": "一般競争入札",
+   "uri": "https://www.naltec.go.jp/publication/i5ss5i00000029ix-att/1225.pdf",
+   "price": null,
+   "kws": [
+    "クラウド"
+   ]
+  },
+  {
+   "name": "08-0049-0304 令和８年度「総務省ホームページシステム」の次期システム移行に向けたコンテンツ調査業務",
+   "date": "2026-12-25",
+   "org": "総務省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "ホームページ"
+   ]
+  },
+  {
+   "name": "ASEAN地域及びインドにおけるデジタルインフラ及びAIに関する課題・ニーズの調査研究",
+   "date": "2026-12-25",
+   "org": "総務省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "AI"
+   ]
+  },
+  {
+   "name": "議員課業務システム移行及び運用保守業務 一式",
+   "date": "2026-12-25",
+   "org": "衆議院",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "ＮＤＬデジタルアーカイブシステムウェブアーカイブシステムの運用・保守作業 １式",
+   "date": "2026-12-25",
+   "org": "衆議院",
+   "pref": "京都府",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "運用保守"
+   ]
+  },
+  {
+   "name": "資料等の翻訳業務（区分１）",
+   "date": "2026-12-25",
+   "org": "財務省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "翻訳"
+   ]
+  },
+  {
+   "name": "資料等の翻訳業務（区分２）",
+   "date": "2026-12-25",
+   "org": "財務省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "翻訳"
+   ]
+  },
+  {
+   "name": "資料等の翻訳業務（区分３）",
+   "date": "2026-12-25",
+   "org": "財務省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "翻訳"
+   ]
+  },
+  {
+   "name": "資料等の翻訳業務（区分４）",
+   "date": "2026-12-25",
+   "org": "財務省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "翻訳"
+   ]
+  },
+  {
+   "name": "生鮮食料品流通情報システムを用いた公表処理等業務",
+   "date": "2026-12-25",
+   "org": "農林水産省",
+   "pref": "東京都",
+   "city": "",
+   "proc": "一般競争入札",
+   "uri": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
+   "price": null,
+   "kws": [
+    "情報システム"
+   ]
+  }
+ ]
+}
